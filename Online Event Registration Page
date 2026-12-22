@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 480px; margin: 20px auto; padding: 0 16px; }
+    input, select { display: block; width: 100%; padding: 8px; margin: 4px 0 14px; box-sizing: border-box; }
+    input[type="checkbox"] { display: inline; width: auto; }
+    button { padding: 10px 20px; margin: 12px 8px 0 0; }
+  </style>
+</head>
+<body>
+  <h1>TechFest 2027 Registration</h1>
+  <p>A one-day college festival with coding, design and quiz competitions. Fill in the form to take part.</p>
+  <form action="#" method="get">
+    <label for="name">Participant name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone number (10 digits)</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+
+    <label for="dob">Date of birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="category">Event category</label>
+    <select id="category" name="category" required>
+      <option value="">Select a category</option>
+      <option>Coding contest</option>
+      <option>Web design</option>
+      <option>Technical quiz</option>
+    </select>
+
+    <label><input type="checkbox" name="terms" required> I accept the event terms and conditions</label><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
